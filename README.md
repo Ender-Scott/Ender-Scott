@@ -1,16 +1,19 @@
-## Hi there 👋
+<h1>Hi, I'm Ender! <br/>
 
-<!--
-**Ender-Scott/Ender-Scott** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2>Recent Projects:</h2>
 
-Here are some ideas to get you started:
+- <b>Kent Hackit Hackathon - May 2026</b>
+  - [New Age](https://github.com/joshmadakor1/Algorithms-Practice)
+- <b>HackSussex Gamejam - December 2025</b>
+  - [Card Game](https://github.com/joshmadakor1/4chan-Image-Analysis-Middleware-C964)
+ 
+<h2>Proof of Proficiency:</h2>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- <b>JavaScript</b>
+  - [Matching Card Game](https://github.com/joshmadakor1/Sentinel-Lab)
+- <b>Assembly</b>
+  - [the gravity game](https://github.com/joshmadakor1/EncrypterPOC)
+
+<h2>Connect with me:</h2>
+
+- [LinkedIn](LINK)
