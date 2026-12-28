@@ -10,10 +10,8 @@
 <h2>Proof of Proficiency:</h2>
 
 - <b>JavaScript</b>
-  - [Matching Card Game](https://github.com/joshmadakor1/Sentinel-Lab)
-- <b>Assembly</b>
-  - [the gravity game](https://github.com/joshmadakor1/EncrypterPOC)
-
+  - [Matching Card Game](https://github.com/Ender-Scott/Matching-Cards)
+ 
 <h2>Connect with me:</h2>
 
-- [LinkedIn](LINK)
+- [LinkedIn](https://www.linkedin.com/in/ender-scott-12b374459/)
