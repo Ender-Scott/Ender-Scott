@@ -3,9 +3,9 @@
 <h2>Recent Projects:</h2>
 
 - <b>Kent Hackit Hackathon - May 2026</b>
-  - [New Age](https://github.com/joshmadakor1/Algorithms-Practice)
+  - [New Age](https://github.com/Ender-Scott/New-Age) - Won "Most Creative"
 - <b>HackSussex Gamejam - December 2025</b>
-  - [Card Game](https://github.com/joshmadakor1/4chan-Image-Analysis-Middleware-C964)
+  - [Wizard Fight](https://github.com/Ender-Scott/Wizard-Fight) - Won "Best Use of Card Based Magic"
  
 <h2>Proof of Proficiency:</h2>
 
